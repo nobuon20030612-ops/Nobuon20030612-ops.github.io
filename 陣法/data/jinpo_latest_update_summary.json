@@ -1,25 +1,59 @@
 {
   "schema": "jinpo-next-phase2-auto-update/v2",
   "source_file": "source-next/英傑一覧.csv",
-  "updated_at": "2026-11-19",
-  "last_added_hero": "長野業正(抜擢)",
+  "updated_at": "2026-12-02",
+  "last_added_hero": "安東愛季",
   "new_registration_only": true,
   "new_heroes": [
     {
-      "番号": 397,
-      "internal_id": "EIK_0405",
-      "英傑名": "早川殿(抜擢)"
+      "番号": 399,
+      "internal_id": "EIK_0407",
+      "英傑名": "山本勘助(探究)"
     },
     {
-      "番号": 398,
-      "internal_id": "EIK_0406",
-      "英傑名": "長野業正(抜擢)"
+      "番号": 400,
+      "internal_id": "EIK_0408",
+      "英傑名": "高山右近"
+    },
+    {
+      "番号": 401,
+      "internal_id": "EIK_0409",
+      "英傑名": "安東愛季"
     }
   ],
   "changed_existing": [],
   "generation": {
-    "full_records": 3205256,
-    "seconds": 168.164,
+    "extended_bond_check": {
+      "normal": {
+        "upper_bound": 12,
+        "counts": {
+          "10": {
+            "衡軛": 0,
+            "鶴翼": 0,
+            "魚鱗": 0,
+            "方円": 0
+          },
+          "11": {
+            "衡軛": 0,
+            "鶴翼": 0,
+            "魚鱗": 0,
+            "方円": 0
+          },
+          "12": {
+            "衡軛": 0,
+            "鶴翼": 0,
+            "魚鱗": 0,
+            "方円": 0
+          }
+        }
+      },
+      "grade3": {
+        "upper_bound": 9,
+        "counts": {}
+      }
+    },
+    "full_records": 4044242,
+    "seconds": 115.413,
     "full_regeneration": true,
     "generation_mode": "full_current_source_only",
     "source_of_truth_only": true
