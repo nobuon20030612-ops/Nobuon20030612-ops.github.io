@@ -1,81 +1,81 @@
 {
   "schema": "tairano-bond56-index/v1",
-  "version": "bond56-auto-fd35a1e5febf5139",
+  "version": "bond56-auto-13e81d1cbf5aa5e1",
   "files": {
     "bond56_model.json.gz": {
       "file": "data/bond56_index/bond56_model.json.gz",
-      "gzip_bytes": 41937,
-      "raw_bytes": 105165,
-      "sha256_16": "e9c6489fa4ef957a"
+      "gzip_bytes": 42142,
+      "raw_bytes": 105666,
+      "sha256_16": "87ce0e96ca10fc66"
     },
     "bond56_core.bin.gz": {
       "file": "data/bond56_index/bond56_core.bin.gz",
-      "gzip_bytes": 3097286,
-      "raw_bytes": 12504142,
-      "sha256_16": "98c0b949f3350482"
+      "gzip_bytes": 3163058,
+      "raw_bytes": 12771058,
+      "sha256_16": "5ca8c031fbd7a098"
     },
     "bondsets.bin.gz": {
       "file": "data/bond56_index/bondsets.bin.gz",
-      "gzip_bytes": 1490323,
-      "raw_bytes": 6916988,
-      "sha256_16": "af598f97b26ceae5"
+      "gzip_bytes": 1544973,
+      "raw_bytes": 7172924,
+      "sha256_16": "4d1c889dc41503a0"
     },
     "cycle2_c5.bin.gz": {
       "file": "data/bond56_index/cycle2_c5.bin.gz",
-      "gzip_bytes": 1955632,
-      "raw_bytes": 6522760,
-      "sha256_16": "c64d947b267bf42e"
+      "gzip_bytes": 2025674,
+      "raw_bytes": 6752248,
+      "sha256_16": "d2d84dbebd4de3c5"
     },
     "cycle2_c6.bin.gz": {
       "file": "data/bond56_index/cycle2_c6.bin.gz",
-      "gzip_bytes": 80638,
-      "raw_bytes": 272416,
-      "sha256_16": "40ded6f5c0cfdb99"
+      "gzip_bytes": 82025,
+      "raw_bytes": 277552,
+      "sha256_16": "aac0b4eb4ace8396"
     },
     "cycle3_c5.bin.gz": {
-      "rows": 8335228,
-      "gzip_bytes": 34087738,
-      "raw_bytes": 133363664,
-      "sha256_16": "bc41d0a9ee2396b6",
+      "rows": 8739429,
+      "gzip_bytes": 35703234,
+      "raw_bytes": 139830880,
+      "sha256_16": "1204f6b58722bb5d",
       "record_size": 16,
       "sharded": true,
       "part_count": 2,
       "parts": [
         {
           "file": "data/bond56_index/cycle3_c5_part001.bin.gz",
-          "rows": 4167614,
-          "gzip_bytes": 16702334,
-          "raw_bytes": 66681840,
-          "sha256_16": "2dacdcc28522299a",
+          "rows": 4369715,
+          "gzip_bytes": 17561448,
+          "raw_bytes": 69915456,
+          "sha256_16": "8f8fd3dbf07a0962",
           "record_size": 16
         },
         {
           "file": "data/bond56_index/cycle3_c5_part002.bin.gz",
-          "rows": 4167614,
-          "gzip_bytes": 17385404,
-          "raw_bytes": 66681840,
-          "sha256_16": "a82143ce6e8b25da",
+          "rows": 4369714,
+          "gzip_bytes": 18141786,
+          "raw_bytes": 69915440,
+          "sha256_16": "75fda31294a57bbb",
           "record_size": 16
         }
       ]
     },
     "cycle3_c6.bin.gz": {
       "file": "data/bond56_index/cycle3_c6.bin.gz",
-      "gzip_bytes": 5781476,
-      "raw_bytes": 21417984,
-      "sha256_16": "10bdf941bc8fb723"
+      "gzip_bytes": 6055650,
+      "raw_bytes": 22435664,
+      "sha256_16": "9d13a2e46621e56a"
     },
     "disjoint_c5.bin.gz": {
       "file": "data/bond56_index/disjoint_c5.bin.gz",
-      "gzip_bytes": 467006,
-      "raw_bytes": 942912,
-      "sha256_16": "ae7307f0856a86cf"
+      "gzip_bytes": 484711,
+      "raw_bytes": 975112,
+      "sha256_16": "5b74d3aa68b15077"
     },
     "disjoint_c6.bin.gz": {
       "file": "data/bond56_index/disjoint_c6.bin.gz",
-      "gzip_bytes": 73744,
-      "raw_bytes": 155272,
-      "sha256_16": "c2e26f739cefc842"
+      "gzip_bytes": 76129,
+      "raw_bytes": 159824,
+      "sha256_16": "8863c2818c4baa0e"
     }
   }
 }

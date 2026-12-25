@@ -1,5 +1,5 @@
 {
-  "version": "unified-v2-top500-recsum-fullmax-5d8527ebfa6f",
+  "version": "unified-v2-top500-recsum-fullmax-edbc9648f199",
   "magic": "JCF1",
   "header_size": 16,
   "record_size": 52,
@@ -426,7 +426,9 @@
     "長野業正(抜擢)",
     "山本勘助(探究)",
     "高山右近",
-    "安東愛季"
+    "安東愛季",
+    "高台院(未)",
+    "加藤清正(未)"
   ],
   "bond_names": [
     "",
@@ -527,70 +529,70 @@
       "7": {
         "衡軛": {
           "file": "data/compact_search_v2/jinpo_normal_c7_kouyaku_v2.bin.gz",
-          "rows": 22601,
-          "gzip_bytes": 585997,
-          "raw_bytes": 1175268,
-          "sha256_16": "83d419e56eabba5a",
+          "rows": 23434,
+          "gzip_bytes": 607225,
+          "raw_bytes": 1218584,
+          "sha256_16": "b9ef40aa7a560f1c",
           "record_size": 52
         },
         "鶴翼": {
           "file": "data/compact_search_v2/jinpo_normal_c7_kakuyoku_v2.bin.gz",
-          "rows": 22601,
-          "gzip_bytes": 586263,
-          "raw_bytes": 1175268,
-          "sha256_16": "342cb8602cd8fadf",
+          "rows": 23434,
+          "gzip_bytes": 607596,
+          "raw_bytes": 1218584,
+          "sha256_16": "2da3dda0c545f2b3",
           "record_size": 52
         },
         "魚鱗": {
-          "rows": 1815772,
-          "gzip_bytes": 43220050,
-          "raw_bytes": 94420160,
-          "sha256_16": "e100345bba1afa87",
+          "rows": 1896239,
+          "gzip_bytes": 45056052,
+          "raw_bytes": 98604444,
+          "sha256_16": "1ad1f34b8a59bc76",
           "record_size": 52,
           "sharded": true,
           "part_count": 2,
           "parts": [
             {
               "file": "data/compact_search_v2/jinpo_normal_c7_gyorin_v2_part001.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 21830569,
-              "raw_bytes": 47210088,
-              "sha256_16": "dcd90d19ef77fae7",
+              "rows": 948120,
+              "gzip_bytes": 22789915,
+              "raw_bytes": 49302256,
+              "sha256_16": "f738edd4c3b748bc",
               "record_size": 52
             },
             {
               "file": "data/compact_search_v2/jinpo_normal_c7_gyorin_v2_part002.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 21389481,
-              "raw_bytes": 47210088,
-              "sha256_16": "314d47d77bdf1842",
+              "rows": 948119,
+              "gzip_bytes": 22266137,
+              "raw_bytes": 49302204,
+              "sha256_16": "1557b084e25b68a5",
               "record_size": 52
             }
           ]
         },
         "方円": {
-          "rows": 1815772,
-          "gzip_bytes": 43261449,
-          "raw_bytes": 94420160,
-          "sha256_16": "4adb4f8439d5fe25",
+          "rows": 1896239,
+          "gzip_bytes": 45098276,
+          "raw_bytes": 98604444,
+          "sha256_16": "34847c55fcf6bbaa",
           "record_size": 52,
           "sharded": true,
           "part_count": 2,
           "parts": [
             {
               "file": "data/compact_search_v2/jinpo_normal_c7_hoen_v2_part001.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 21858842,
-              "raw_bytes": 47210088,
-              "sha256_16": "bf95cc61a16bc2bd",
+              "rows": 948120,
+              "gzip_bytes": 22818757,
+              "raw_bytes": 49302256,
+              "sha256_16": "a4de856c01afba2a",
               "record_size": 52
             },
             {
               "file": "data/compact_search_v2/jinpo_normal_c7_hoen_v2_part002.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 21402607,
-              "raw_bytes": 47210088,
-              "sha256_16": "46ca5a63333cd80c",
+              "rows": 948119,
+              "gzip_bytes": 22279519,
+              "raw_bytes": 49302204,
+              "sha256_16": "43a8fe327dd366f7",
               "record_size": 52
             }
           ]
@@ -615,18 +617,18 @@
         },
         "魚鱗": {
           "file": "data/compact_search_v2/jinpo_normal_c8_gyorin_v2.bin.gz",
-          "rows": 23684,
-          "gzip_bytes": 610020,
-          "raw_bytes": 1231584,
-          "sha256_16": "e2de588b0ed7c7f7",
+          "rows": 24433,
+          "gzip_bytes": 629238,
+          "raw_bytes": 1270532,
+          "sha256_16": "537b0d2a7976e7e0",
           "record_size": 52
         },
         "方円": {
           "file": "data/compact_search_v2/jinpo_normal_c8_hoen_v2.bin.gz",
-          "rows": 23684,
-          "gzip_bytes": 610867,
-          "raw_bytes": 1231584,
-          "sha256_16": "d892f635d5d84430",
+          "rows": 24433,
+          "gzip_bytes": 630156,
+          "raw_bytes": 1270532,
+          "sha256_16": "e881b83451871fda",
           "record_size": 52
         }
       },
@@ -992,70 +994,70 @@
       "7": {
         "衡軛": {
           "file": "data/compact_search_v2/fullmax_stats/normal/c7_kouyaku.bin.gz",
-          "rows": 22601,
-          "gzip_bytes": 447854,
-          "raw_bytes": 587642,
-          "sha256_16": "5001acffd6503f43",
+          "rows": 23434,
+          "gzip_bytes": 464057,
+          "raw_bytes": 609300,
+          "sha256_16": "59a2b94dc132cacf",
           "record_size": 26
         },
         "鶴翼": {
           "file": "data/compact_search_v2/fullmax_stats/normal/c7_kakuyoku.bin.gz",
-          "rows": 22601,
-          "gzip_bytes": 448105,
-          "raw_bytes": 587642,
-          "sha256_16": "d36cbb33df39a0f8",
+          "rows": 23434,
+          "gzip_bytes": 464262,
+          "raw_bytes": 609300,
+          "sha256_16": "01e3671216ceb820",
           "record_size": 26
         },
         "魚鱗": {
-          "rows": 1815772,
-          "gzip_bytes": 33102631,
-          "raw_bytes": 47210088,
-          "sha256_16": "814fcdf64e6fcecc",
+          "rows": 1896239,
+          "gzip_bytes": 34489227,
+          "raw_bytes": 49302230,
+          "sha256_16": "5c9440a81afc94e2",
           "record_size": 26,
           "sharded": true,
           "part_count": 2,
           "parts": [
             {
               "file": "data/compact_search_v2/fullmax_stats/normal/c7_gyorin_part001.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 16767078,
-              "raw_bytes": 23605052,
-              "sha256_16": "bd366a9df8a0a277",
+              "rows": 948120,
+              "gzip_bytes": 17500976,
+              "raw_bytes": 24651136,
+              "sha256_16": "8d711d0168d42603",
               "record_size": 26
             },
             {
               "file": "data/compact_search_v2/fullmax_stats/normal/c7_gyorin_part002.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 16335553,
-              "raw_bytes": 23605052,
-              "sha256_16": "4b4f7b30d8823e0f",
+              "rows": 948119,
+              "gzip_bytes": 16988251,
+              "raw_bytes": 24651110,
+              "sha256_16": "6cac5a5201980750",
               "record_size": 26
             }
           ]
         },
         "方円": {
-          "rows": 1815772,
-          "gzip_bytes": 33154255,
-          "raw_bytes": 47210088,
-          "sha256_16": "e5a95193ed3ea74c",
+          "rows": 1896239,
+          "gzip_bytes": 34542466,
+          "raw_bytes": 49302230,
+          "sha256_16": "b7756e145967c992",
           "record_size": 26,
           "sharded": true,
           "part_count": 2,
           "parts": [
             {
               "file": "data/compact_search_v2/fullmax_stats/normal/c7_hoen_part001.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 16794832,
-              "raw_bytes": 23605052,
-              "sha256_16": "1ef4ba85121dee8e",
+              "rows": 948120,
+              "gzip_bytes": 17529621,
+              "raw_bytes": 24651136,
+              "sha256_16": "09a3a5ca5ebb8985",
               "record_size": 26
             },
             {
               "file": "data/compact_search_v2/fullmax_stats/normal/c7_hoen_part002.bin.gz",
-              "rows": 907886,
-              "gzip_bytes": 16359423,
-              "raw_bytes": 23605052,
-              "sha256_16": "7a8d996771379eae",
+              "rows": 948119,
+              "gzip_bytes": 17012845,
+              "raw_bytes": 24651110,
+              "sha256_16": "fc4fb5dc7da6d867",
               "record_size": 26
             }
           ]
@@ -1080,18 +1082,18 @@
         },
         "魚鱗": {
           "file": "data/compact_search_v2/fullmax_stats/normal/c8_gyorin.bin.gz",
-          "rows": 23684,
-          "gzip_bytes": 469268,
-          "raw_bytes": 615800,
-          "sha256_16": "dbd39cc8aab94573",
+          "rows": 24433,
+          "gzip_bytes": 483712,
+          "raw_bytes": 635274,
+          "sha256_16": "7228d32b541068ff",
           "record_size": 26
         },
         "方円": {
           "file": "data/compact_search_v2/fullmax_stats/normal/c8_hoen.bin.gz",
-          "rows": 23684,
-          "gzip_bytes": 470797,
-          "raw_bytes": 615800,
-          "sha256_16": "ccf8b81fa9152cd3",
+          "rows": 24433,
+          "gzip_bytes": 485153,
+          "raw_bytes": 635274,
+          "sha256_16": "980dc2c420ee86f1",
           "record_size": 26
         }
       },
@@ -1465,30 +1467,30 @@
         "衡軛": {
           "file": "data/compact_search_v2/jinpo_top_normal_c7_kouyaku_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 13820,
+          "gzip_bytes": 13845,
           "raw_bytes": 26016,
-          "sha256_16": "6628204c9205052c"
+          "sha256_16": "f4fc719a7699a2be"
         },
         "鶴翼": {
           "file": "data/compact_search_v2/jinpo_top_normal_c7_kakuyoku_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 13803,
+          "gzip_bytes": 13822,
           "raw_bytes": 26016,
-          "sha256_16": "38140ca4fcbbfa48"
+          "sha256_16": "834a4e3f0a952810"
         },
         "魚鱗": {
           "file": "data/compact_search_v2/jinpo_top_normal_c7_gyorin_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 13762,
+          "gzip_bytes": 13861,
           "raw_bytes": 26016,
-          "sha256_16": "dd7e67e136f0ee5c"
+          "sha256_16": "3a23a1bbd9f49eb8"
         },
         "方円": {
           "file": "data/compact_search_v2/jinpo_top_normal_c7_hoen_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 13840,
+          "gzip_bytes": 13947,
           "raw_bytes": 26016,
-          "sha256_16": "874ab16ac7b0d7bf"
+          "sha256_16": "b84063b2b92e1ec6"
         }
       },
       "8": {
@@ -1509,16 +1511,16 @@
         "魚鱗": {
           "file": "data/compact_search_v2/jinpo_top_normal_c8_gyorin_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 14296,
+          "gzip_bytes": 14398,
           "raw_bytes": 26016,
-          "sha256_16": "92bf428d8c7c0a72"
+          "sha256_16": "00be568fa04bf7aa"
         },
         "方円": {
           "file": "data/compact_search_v2/jinpo_top_normal_c8_hoen_v2.bin.gz",
           "rows": 500,
-          "gzip_bytes": 14316,
+          "gzip_bytes": 14445,
           "raw_bytes": 26016,
-          "sha256_16": "179c1e808f945da7"
+          "sha256_16": "4e317fad08bb27a4"
         }
       },
       "9": {
@@ -1834,316 +1836,316 @@
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14763,
+            "gzip_bytes": 14780,
             "raw_bytes": 26016,
-            "sha256_16": "31a847bb722e739e"
+            "sha256_16": "08b4eff4f95ddc22"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13828,
+            "gzip_bytes": 13879,
             "raw_bytes": 26016,
-            "sha256_16": "db2e9ed48819af5e"
+            "sha256_16": "24413780cd599e64"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13817,
+            "gzip_bytes": 13619,
             "raw_bytes": 26016,
-            "sha256_16": "9046d345ac38e0e0"
+            "sha256_16": "088eabf3dc31591b"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13896,
+            "gzip_bytes": 13895,
             "raw_bytes": 26016,
-            "sha256_16": "0178fd066c969ba1"
+            "sha256_16": "e55e72adca584777"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13441,
+            "gzip_bytes": 13442,
             "raw_bytes": 26016,
-            "sha256_16": "41fbf8a5f90f9e10"
+            "sha256_16": "d1bfa25b2631e16d"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13721,
+            "gzip_bytes": 13713,
             "raw_bytes": 26016,
-            "sha256_16": "97b2c78b042ca8e3"
+            "sha256_16": "25b6ddd3699532ff"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14116,
+            "gzip_bytes": 14138,
             "raw_bytes": 26016,
-            "sha256_16": "2fee9e1ed232cc1f"
+            "sha256_16": "3468d08bc96a68d3"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_07_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13428,
+            "gzip_bytes": 13411,
             "raw_bytes": 26016,
-            "sha256_16": "a0c82aa7f72ba617"
+            "sha256_16": "283dd21751bb17a7"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_08_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13292,
+            "gzip_bytes": 13286,
             "raw_bytes": 26016,
-            "sha256_16": "d321481d5cb6d7a5"
+            "sha256_16": "5af040929a59c9b2"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13453,
+            "gzip_bytes": 13441,
             "raw_bytes": 26016,
-            "sha256_16": "9a58250500b32f68"
+            "sha256_16": "f4d30e58d9b7b6df"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kouyaku_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13300,
+            "gzip_bytes": 13273,
             "raw_bytes": 26016,
-            "sha256_16": "c29c4b6de14a845e"
+            "sha256_16": "1169bbd29ef597d5"
           }
         },
         "鶴翼": {
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14790,
+            "gzip_bytes": 14802,
             "raw_bytes": 26016,
-            "sha256_16": "2d5ae84208921770"
+            "sha256_16": "9ad13cd50018aabb"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13833,
+            "gzip_bytes": 13897,
             "raw_bytes": 26016,
-            "sha256_16": "5d1de3625b8df5e5"
+            "sha256_16": "308d2e9e356a1a64"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13798,
+            "gzip_bytes": 13591,
             "raw_bytes": 26016,
-            "sha256_16": "6c850ccf54a2c8e0"
+            "sha256_16": "31ce7e280fcc660d"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13897,
+            "gzip_bytes": 13882,
             "raw_bytes": 26016,
-            "sha256_16": "7db932302e130904"
+            "sha256_16": "c81f0ac8d2868bc3"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13431,
+            "gzip_bytes": 13430,
             "raw_bytes": 26016,
-            "sha256_16": "f9ba6b4dcd48f3a0"
+            "sha256_16": "65d106e2ae655e39"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13694,
+            "gzip_bytes": 13690,
             "raw_bytes": 26016,
-            "sha256_16": "5142f3ec06b8f8c6"
+            "sha256_16": "e90703df3593a661"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14137,
+            "gzip_bytes": 14138,
             "raw_bytes": 26016,
-            "sha256_16": "b03c4419f26ce968"
+            "sha256_16": "8b81532a87c5f093"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_07_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13434,
+            "gzip_bytes": 13423,
             "raw_bytes": 26016,
-            "sha256_16": "cd7986f1481e600a"
+            "sha256_16": "f6684635f9f56435"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_08_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13308,
+            "gzip_bytes": 13290,
             "raw_bytes": 26016,
-            "sha256_16": "c7b296736f8b7073"
+            "sha256_16": "72095781a59445ed"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13442,
+            "gzip_bytes": 13430,
             "raw_bytes": 26016,
-            "sha256_16": "cdad3a3365a86cee"
+            "sha256_16": "ca8d3e02dc97c9a0"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_kakuyoku_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13244,
+            "gzip_bytes": 13242,
             "raw_bytes": 26016,
-            "sha256_16": "3f853dacd12b76f0"
+            "sha256_16": "284d5bcfa87b989d"
           }
         },
         "魚鱗": {
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 15090,
+            "gzip_bytes": 15095,
             "raw_bytes": 26016,
-            "sha256_16": "d409d3d7db46cfd0"
+            "sha256_16": "0126d18c06d73503"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12619,
+            "gzip_bytes": 13066,
             "raw_bytes": 26016,
-            "sha256_16": "fddfae7be5352d24"
+            "sha256_16": "9ceb69b357baa5ec"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 10548,
+            "gzip_bytes": 10142,
             "raw_bytes": 26016,
-            "sha256_16": "75a1a581518241b8"
+            "sha256_16": "f82af5c619fa0776"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13063,
+            "gzip_bytes": 13089,
             "raw_bytes": 26016,
-            "sha256_16": "e68aae7566a536d9"
+            "sha256_16": "de9894fdebc18685"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13292,
+            "gzip_bytes": 13288,
             "raw_bytes": 26016,
-            "sha256_16": "4b335d9d7545c3f4"
+            "sha256_16": "b9ea597de3636f11"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12978,
+            "gzip_bytes": 12981,
             "raw_bytes": 26016,
-            "sha256_16": "191fd9b8ecece0bf"
+            "sha256_16": "f57aeb06fade3906"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13313,
+            "gzip_bytes": 13312,
             "raw_bytes": 26016,
-            "sha256_16": "f56ff5807adfa341"
+            "sha256_16": "9854380a0ac96ce9"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_07_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12826,
+            "gzip_bytes": 12801,
             "raw_bytes": 26016,
-            "sha256_16": "88b3152f86b21c2d"
+            "sha256_16": "6324abbccc8ddbaf"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_08_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13395,
+            "gzip_bytes": 13350,
             "raw_bytes": 26016,
-            "sha256_16": "40ffbaea2ccac265"
+            "sha256_16": "b91aa9facba168f9"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12999,
+            "gzip_bytes": 12945,
             "raw_bytes": 26016,
-            "sha256_16": "fde892c674e824a4"
+            "sha256_16": "1898391c1ecea634"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_gyorin_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12775,
+            "gzip_bytes": 12734,
             "raw_bytes": 26016,
-            "sha256_16": "050d23c498f7bb3e"
+            "sha256_16": "afc66a7ecddbcbe6"
           }
         },
         "方円": {
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 15138,
+            "gzip_bytes": 15140,
             "raw_bytes": 26016,
-            "sha256_16": "ca7e4f5842922e4a"
+            "sha256_16": "bfe920d44f04ceb2"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12587,
+            "gzip_bytes": 13054,
             "raw_bytes": 26016,
-            "sha256_16": "52e5b8ccb75550fd"
+            "sha256_16": "33bf416f6d0fa823"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 10563,
+            "gzip_bytes": 10139,
             "raw_bytes": 26016,
-            "sha256_16": "0af60001980e6933"
+            "sha256_16": "8ee6155d50dadfa1"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13058,
+            "gzip_bytes": 13085,
             "raw_bytes": 26016,
-            "sha256_16": "c95dc6db3ab7f9fe"
+            "sha256_16": "3853772624624ae6"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13270,
+            "gzip_bytes": 13293,
             "raw_bytes": 26016,
-            "sha256_16": "e88cbc4596ce99e0"
+            "sha256_16": "a47e04838db1dc86"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12997,
+            "gzip_bytes": 13000,
             "raw_bytes": 26016,
-            "sha256_16": "5bbd93dbb8d12635"
+            "sha256_16": "aaffe77fc32fbfcc"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13312,
+            "gzip_bytes": 13289,
             "raw_bytes": 26016,
-            "sha256_16": "353a9be510044509"
+            "sha256_16": "6cbc8ac0c0a64dd4"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_07_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12860,
+            "gzip_bytes": 12844,
             "raw_bytes": 26016,
-            "sha256_16": "dfcda63f534bd142"
+            "sha256_16": "b472b04888190fcc"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_08_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13411,
+            "gzip_bytes": 13387,
             "raw_bytes": 26016,
-            "sha256_16": "d6aaec15027614d6"
+            "sha256_16": "53414680bd64154f"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13067,
+            "gzip_bytes": 13027,
             "raw_bytes": 26016,
-            "sha256_16": "658d9d9eb2f0273e"
+            "sha256_16": "209e9aeaf982b1bd"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c7_hoen_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 12839,
+            "gzip_bytes": 12816,
             "raw_bytes": 26016,
-            "sha256_16": "c209e42ed1b525a0"
+            "sha256_16": "93c28b87d8772462"
           }
         }
       },
@@ -2310,158 +2312,158 @@
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 15034,
+            "gzip_bytes": 14973,
             "raw_bytes": 26016,
-            "sha256_16": "6c2cfbecd9e3a3e4"
+            "sha256_16": "0662b15f47e47e6a"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14337,
+            "gzip_bytes": 14402,
             "raw_bytes": 26016,
-            "sha256_16": "81ac6576f48421b8"
+            "sha256_16": "f17a90938b383cc3"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13107,
+            "gzip_bytes": 12401,
             "raw_bytes": 26016,
-            "sha256_16": "e766a46eb9ad1257"
+            "sha256_16": "3028aa37234a6002"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14037,
+            "gzip_bytes": 14073,
             "raw_bytes": 26016,
-            "sha256_16": "3d727077bcccccae"
+            "sha256_16": "dfc09a19f048f2f6"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14529,
+            "gzip_bytes": 14531,
             "raw_bytes": 26016,
-            "sha256_16": "93ee1eb8a4aa4ee1"
+            "sha256_16": "5b2dcbe3901d3ab1"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14116,
+            "gzip_bytes": 14129,
             "raw_bytes": 26016,
-            "sha256_16": "2cbb0485b71c1867"
+            "sha256_16": "b51a424f0b92079b"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13546,
+            "gzip_bytes": 13540,
             "raw_bytes": 26016,
-            "sha256_16": "03a3632de9044512"
+            "sha256_16": "bf18306c45bc4dd8"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_07_v2.bin.gz",
             "rows": 500,
             "gzip_bytes": 13417,
             "raw_bytes": 26016,
-            "sha256_16": "7880f0862debdec1"
+            "sha256_16": "a7badc582255938e"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_08_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13295,
+            "gzip_bytes": 13297,
             "raw_bytes": 26016,
-            "sha256_16": "0ad9ef5e523e79f2"
+            "sha256_16": "d5782daf55004644"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13395,
+            "gzip_bytes": 13388,
             "raw_bytes": 26016,
-            "sha256_16": "dd788bbcd9de01a3"
+            "sha256_16": "a337a631d9a91434"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_gyorin_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13208,
+            "gzip_bytes": 13204,
             "raw_bytes": 26016,
-            "sha256_16": "be2afe1b551d683c"
+            "sha256_16": "1ebb925b1f4b18af"
           }
         },
         "方円": {
           "生命": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_00_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 15051,
+            "gzip_bytes": 14988,
             "raw_bytes": 26016,
-            "sha256_16": "6159ded84a42c196"
+            "sha256_16": "b384097e7a8dd603"
           },
           "気合": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_01_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14366,
+            "gzip_bytes": 14424,
             "raw_bytes": 26016,
-            "sha256_16": "a596c7bacbaa08d1"
+            "sha256_16": "35afa400cb20b1f8"
           },
           "腕力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_02_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13112,
+            "gzip_bytes": 12421,
             "raw_bytes": 26016,
-            "sha256_16": "87ecfd4db0d43d4f"
+            "sha256_16": "5feefce07c16e6d1"
           },
           "耐久力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_03_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14040,
+            "gzip_bytes": 14057,
             "raw_bytes": 26016,
-            "sha256_16": "8fe1fab08a5e5f53"
+            "sha256_16": "9ab61af3a8d03737"
           },
           "器用さ": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_04_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14535,
+            "gzip_bytes": 14532,
             "raw_bytes": 26016,
-            "sha256_16": "054de02051aea214"
+            "sha256_16": "8a7f5948a9d4c930"
           },
           "知力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_05_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 14121,
+            "gzip_bytes": 14144,
             "raw_bytes": 26016,
-            "sha256_16": "f479951eb70432e3"
+            "sha256_16": "a8baad142cf63228"
           },
           "魅力": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_06_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13582,
+            "gzip_bytes": 13590,
             "raw_bytes": 26016,
-            "sha256_16": "a9c043ed78f0a5ee"
+            "sha256_16": "41ac647a73a3bd30"
           },
           "土属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_07_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13464,
+            "gzip_bytes": 13465,
             "raw_bytes": 26016,
-            "sha256_16": "faafe9c6efebaf72"
+            "sha256_16": "bf3d978cc938b341"
           },
           "水属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_08_v2.bin.gz",
             "rows": 500,
             "gzip_bytes": 13329,
             "raw_bytes": 26016,
-            "sha256_16": "810d7dfd12753410"
+            "sha256_16": "00d41eba28f0e427"
           },
           "火属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_09_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13425,
+            "gzip_bytes": 13414,
             "raw_bytes": 26016,
-            "sha256_16": "bbf163d04e264926"
+            "sha256_16": "801175b22f78ab15"
           },
           "風属性": {
             "file": "data/compact_search_v2/jinpo_sort_normal_c8_hoen_10_v2.bin.gz",
             "rows": 500,
-            "gzip_bytes": 13266,
+            "gzip_bytes": 13268,
             "raw_bytes": 26016,
-            "sha256_16": "a424544b99158ed9"
+            "sha256_16": "ad8448460d0392cd"
           }
         }
       },
@@ -5657,36 +5659,36 @@
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52918,
+          "gzip_bytes": 53039,
           "raw_bytes": 108016,
-          "sha256_16": "78f3dca4ffee615c",
+          "sha256_16": "54d287bc1a4ab965",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55408,
+          "gzip_bytes": 55287,
           "raw_bytes": 108016,
-          "sha256_16": "fa275de97c93adec",
+          "sha256_16": "a0115aa5ad395a17",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55331,
+          "gzip_bytes": 55280,
           "raw_bytes": 108016,
-          "sha256_16": "5b0bbfa79025a2a2",
+          "sha256_16": "af6dc79e2bcb4854",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 56035,
+          "gzip_bytes": 55961,
           "raw_bytes": 108016,
-          "sha256_16": "4175081bdcc69246",
+          "sha256_16": "7c097e95ed67c603",
           "record_size": 54,
           "limit_per_formation": 500
         },
@@ -5695,52 +5697,52 @@
           "rows": 2000,
           "gzip_bytes": 55637,
           "raw_bytes": 108016,
-          "sha256_16": "605d44fed92e7be0",
+          "sha256_16": "1ae0ebe85e3df874",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55745,
+          "gzip_bytes": 55673,
           "raw_bytes": 108016,
-          "sha256_16": "55a649bc83009ded",
+          "sha256_16": "414f406ac6e1a2d2",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55423,
+          "gzip_bytes": 55408,
           "raw_bytes": 108016,
-          "sha256_16": "059bcb637a35e070",
+          "sha256_16": "fe9bf397ddb47d44",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55428,
+          "gzip_bytes": 55357,
           "raw_bytes": 108016,
-          "sha256_16": "63eb2860e124ea86",
+          "sha256_16": "fe4a432286ce7913",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55358,
+          "gzip_bytes": 55300,
           "raw_bytes": 108016,
-          "sha256_16": "4ef1e2d7cad35dc8",
+          "sha256_16": "1532bff9bc69fb00",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/life__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55383,
+          "gzip_bytes": 55329,
           "raw_bytes": 108016,
-          "sha256_16": "505240eb9b87be67",
+          "sha256_16": "e744b0bb1706fac6",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -5749,90 +5751,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52897,
+          "gzip_bytes": 52991,
           "raw_bytes": 108016,
-          "sha256_16": "459792d2fedb4225",
+          "sha256_16": "9c20bb12c094822f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50372,
+          "gzip_bytes": 51137,
           "raw_bytes": 108016,
-          "sha256_16": "2e558f46776f5650",
+          "sha256_16": "a20a518379796798",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 49961,
+          "gzip_bytes": 50933,
           "raw_bytes": 108016,
-          "sha256_16": "9bd53afe9c61aa9a",
+          "sha256_16": "85e52978aa6c7b57",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50139,
+          "gzip_bytes": 51091,
           "raw_bytes": 108016,
-          "sha256_16": "b06c0e6768c2fdcf",
+          "sha256_16": "0abfd79247bd5a19",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50182,
+          "gzip_bytes": 50914,
           "raw_bytes": 108016,
-          "sha256_16": "6705ef50011238b3",
+          "sha256_16": "ae852f3e8d1d2d8e",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50739,
+          "gzip_bytes": 51574,
           "raw_bytes": 108016,
-          "sha256_16": "eddeaefac19b4a9d",
+          "sha256_16": "1dd2ae795216e4c6",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50164,
+          "gzip_bytes": 51050,
           "raw_bytes": 108016,
-          "sha256_16": "f91b99ee7cabb90e",
+          "sha256_16": "b03d8c8177e554c7",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50132,
+          "gzip_bytes": 51083,
           "raw_bytes": 108016,
-          "sha256_16": "0056d5a16a4f47ba",
+          "sha256_16": "fbfca0375464e9ac",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50164,
+          "gzip_bytes": 51051,
           "raw_bytes": 108016,
-          "sha256_16": "c424794e68de1115",
+          "sha256_16": "702c710bdd77c724",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/ki__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50098,
+          "gzip_bytes": 51026,
           "raw_bytes": 108016,
-          "sha256_16": "8176de45312e4a27",
+          "sha256_16": "86d353082c655202",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -5841,90 +5843,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55385,
+          "gzip_bytes": 55286,
           "raw_bytes": 108016,
-          "sha256_16": "5b098b44d79b2a8b",
+          "sha256_16": "2768d300d17a3e16",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50388,
+          "gzip_bytes": 51157,
           "raw_bytes": 108016,
-          "sha256_16": "926a4f1dc7d8cc78",
+          "sha256_16": "49f02fd9bc26d980",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 47860,
+          "gzip_bytes": 47019,
           "raw_bytes": 108016,
-          "sha256_16": "7b8ab98746348d6c",
+          "sha256_16": "5ece7d2ab1c6e812",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 47960,
+          "gzip_bytes": 47379,
           "raw_bytes": 108016,
-          "sha256_16": "0c2bf8a1be90dd51",
+          "sha256_16": "a8974dc86205f093",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54280,
+          "gzip_bytes": 53782,
           "raw_bytes": 108016,
-          "sha256_16": "b79323c27275f994",
+          "sha256_16": "0c597dbae3b7d472",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50550,
+          "gzip_bytes": 50000,
           "raw_bytes": 108016,
-          "sha256_16": "4bd3c09605ef885b",
+          "sha256_16": "7d58698332ad0c7e",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50907,
+          "gzip_bytes": 50088,
           "raw_bytes": 108016,
-          "sha256_16": "eaf20f5a2bcf1bbb",
+          "sha256_16": "bb7e3a1fe8d8d1f1",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51467,
+          "gzip_bytes": 50395,
           "raw_bytes": 108016,
-          "sha256_16": "8ce2fdd8ff844b33",
+          "sha256_16": "7c9d1d6d5d5dc258",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52232,
+          "gzip_bytes": 51394,
           "raw_bytes": 108016,
-          "sha256_16": "122f5fafc9b998cd",
+          "sha256_16": "f8d3e62b3af5cdc3",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/str__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51615,
+          "gzip_bytes": 50753,
           "raw_bytes": 108016,
-          "sha256_16": "f2dbcb7596bd2338",
+          "sha256_16": "1ac5324c4e6ca6dc",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -5933,90 +5935,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55283,
+          "gzip_bytes": 55277,
           "raw_bytes": 108016,
-          "sha256_16": "0ee0260f0c1c8486",
+          "sha256_16": "a973ec18a32d588a",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 49957,
+          "gzip_bytes": 50933,
           "raw_bytes": 108016,
-          "sha256_16": "9ad8575d1178507f",
+          "sha256_16": "00dffb4367f75f10",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 47846,
+          "gzip_bytes": 47064,
           "raw_bytes": 108016,
-          "sha256_16": "a512bd89a805b0a0",
+          "sha256_16": "186c55a59b1c5ef7",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52980,
+          "gzip_bytes": 52989,
           "raw_bytes": 108016,
-          "sha256_16": "6fe1bce1b3551966",
+          "sha256_16": "1b0c397e11bed323",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54197,
+          "gzip_bytes": 54359,
           "raw_bytes": 108016,
-          "sha256_16": "147921c740b77539",
+          "sha256_16": "46fbd98c81181ad1",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53711,
+          "gzip_bytes": 53780,
           "raw_bytes": 108016,
-          "sha256_16": "fc81e9bd5a0c3be8",
+          "sha256_16": "5f16bd8cf1a4156f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 56423,
+          "gzip_bytes": 56419,
           "raw_bytes": 108016,
-          "sha256_16": "e7f662b76ad3b2ae",
+          "sha256_16": "2bcf68d142e29b41",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55340,
+          "gzip_bytes": 55335,
           "raw_bytes": 108016,
-          "sha256_16": "d577b2cfffe3e2b7",
+          "sha256_16": "588294602fdb7ea7",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55537,
+          "gzip_bytes": 55515,
           "raw_bytes": 108016,
-          "sha256_16": "8f6833e4b2c652ee",
+          "sha256_16": "f58419c880b78d6a",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/vit__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55303,
+          "gzip_bytes": 55254,
           "raw_bytes": 108016,
-          "sha256_16": "4c224afb7ec7144e",
+          "sha256_16": "64cfdd7d206aa49f",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6025,90 +6027,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 56010,
+          "gzip_bytes": 55943,
           "raw_bytes": 108016,
-          "sha256_16": "fad4eb6d7091ccfa",
+          "sha256_16": "fb32ade947d8ecaa",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50131,
+          "gzip_bytes": 51062,
           "raw_bytes": 108016,
-          "sha256_16": "9330c5338b198cea",
+          "sha256_16": "758fcd9caa990be9",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 47994,
+          "gzip_bytes": 47452,
           "raw_bytes": 108016,
-          "sha256_16": "cdd064916908d8d8",
+          "sha256_16": "51b0480e3aa70006",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52971,
+          "gzip_bytes": 52940,
           "raw_bytes": 108016,
-          "sha256_16": "5dc21c79a40a8991",
+          "sha256_16": "1789c4aea6601018",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53271,
+          "gzip_bytes": 53278,
           "raw_bytes": 108016,
-          "sha256_16": "c2aab7c989824b4c",
+          "sha256_16": "40c6a68bb782aa22",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53058,
+          "gzip_bytes": 53165,
           "raw_bytes": 108016,
-          "sha256_16": "74ab09c2371a9a11",
+          "sha256_16": "15c7ebca86334058",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52389,
+          "gzip_bytes": 52346,
           "raw_bytes": 108016,
-          "sha256_16": "37bf98124da72f6d",
+          "sha256_16": "0bdc5307716d744c",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52239,
+          "gzip_bytes": 52223,
           "raw_bytes": 108016,
-          "sha256_16": "5046cc7617e06c56",
+          "sha256_16": "8d12adff63d28671",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52811,
+          "gzip_bytes": 52751,
           "raw_bytes": 108016,
-          "sha256_16": "23a8b7b880aecc15",
+          "sha256_16": "a7d1135167b082d8",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/dex__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52483,
+          "gzip_bytes": 52413,
           "raw_bytes": 108016,
-          "sha256_16": "f6583ed09ad37d46",
+          "sha256_16": "c21572228cbe1850",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6117,90 +6119,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55645,
+          "gzip_bytes": 55611,
           "raw_bytes": 108016,
-          "sha256_16": "8b0084645c4dc750",
+          "sha256_16": "fdf33fb4a527dbb4",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50199,
+          "gzip_bytes": 50915,
           "raw_bytes": 108016,
-          "sha256_16": "fb976642cabe10aa",
+          "sha256_16": "75fa517a6b829215",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54219,
+          "gzip_bytes": 53795,
           "raw_bytes": 108016,
-          "sha256_16": "ba33628cb09bdef5",
+          "sha256_16": "86b7898773d345f0",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54226,
+          "gzip_bytes": 54257,
           "raw_bytes": 108016,
-          "sha256_16": "9020646d2337294b",
+          "sha256_16": "96b3e325edd04abe",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53263,
+          "gzip_bytes": 53261,
           "raw_bytes": 108016,
-          "sha256_16": "b9c3cfdbf3fa9fec",
+          "sha256_16": "dd2500d9141f80d8",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52556,
+          "gzip_bytes": 52532,
           "raw_bytes": 108016,
-          "sha256_16": "fca806d1c6fb4d9e",
+          "sha256_16": "33c3eafba367ea6c",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51387,
+          "gzip_bytes": 51468,
           "raw_bytes": 108016,
-          "sha256_16": "6befdb56b799b092",
+          "sha256_16": "7a9c8e8a4fbde35d",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50988,
+          "gzip_bytes": 51090,
           "raw_bytes": 108016,
-          "sha256_16": "df8bedf3a0e1d32a",
+          "sha256_16": "d813c3154f56004f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51381,
+          "gzip_bytes": 51446,
           "raw_bytes": 108016,
-          "sha256_16": "3304ad0a63843708",
+          "sha256_16": "1821e7e2c275950a",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/int__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51403,
+          "gzip_bytes": 51470,
           "raw_bytes": 108016,
-          "sha256_16": "dadac1ad6b4f267f",
+          "sha256_16": "17201376b0d5208d",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6209,90 +6211,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55744,
+          "gzip_bytes": 55676,
           "raw_bytes": 108016,
-          "sha256_16": "ec943f69ce6186c6",
+          "sha256_16": "a5cdbb238c57d06f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50732,
+          "gzip_bytes": 51590,
           "raw_bytes": 108016,
-          "sha256_16": "437d0d789b8354ef",
+          "sha256_16": "060b6a0c75e0d6e6",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50578,
+          "gzip_bytes": 50010,
           "raw_bytes": 108016,
-          "sha256_16": "53fffd3cc8fa0f11",
+          "sha256_16": "819c4f80a2caf9ff",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53722,
+          "gzip_bytes": 53768,
           "raw_bytes": 108016,
-          "sha256_16": "77ade9b79b83f71c",
+          "sha256_16": "bd71b52c89c23774",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53072,
+          "gzip_bytes": 53165,
           "raw_bytes": 108016,
-          "sha256_16": "bfa7c4461f25296d",
+          "sha256_16": "9921d91e7d0c6525",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52487,
+          "gzip_bytes": 52510,
           "raw_bytes": 108016,
-          "sha256_16": "59968a97ba656f54",
+          "sha256_16": "8f9403ad7383da8b",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53903,
+          "gzip_bytes": 53945,
           "raw_bytes": 108016,
-          "sha256_16": "525a7815564f1971",
+          "sha256_16": "f0c6f80585cc0a6b",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54045,
+          "gzip_bytes": 54031,
           "raw_bytes": 108016,
-          "sha256_16": "0abbb29a6af74878",
+          "sha256_16": "dffbb7fe4861359e",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54110,
+          "gzip_bytes": 54187,
           "raw_bytes": 108016,
-          "sha256_16": "b2f77580a6535d62",
+          "sha256_16": "d25a622141f5c74c",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/cha__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53719,
+          "gzip_bytes": 53792,
           "raw_bytes": 108016,
-          "sha256_16": "7a812c7b774e30fc",
+          "sha256_16": "a68b80d11cc84a64",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6301,90 +6303,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55446,
+          "gzip_bytes": 55411,
           "raw_bytes": 108016,
-          "sha256_16": "8ce712b84bfae5c5",
+          "sha256_16": "76e678b3d14e1a35",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50187,
+          "gzip_bytes": 51069,
           "raw_bytes": 108016,
-          "sha256_16": "fae3e1ccdab634e7",
+          "sha256_16": "ff95d04d92990e0f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50980,
+          "gzip_bytes": 50144,
           "raw_bytes": 108016,
-          "sha256_16": "112a52a2614c0925",
+          "sha256_16": "503224e1be424462",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 56393,
+          "gzip_bytes": 56361,
           "raw_bytes": 108016,
-          "sha256_16": "c07397accd32b949",
+          "sha256_16": "3b6ad5d0db5bda9e",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52374,
+          "gzip_bytes": 52330,
           "raw_bytes": 108016,
-          "sha256_16": "afe398e4dbe9621a",
+          "sha256_16": "a1f1087ac87548c8",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51365,
+          "gzip_bytes": 51437,
           "raw_bytes": 108016,
-          "sha256_16": "74dc9d21d4e3355a",
+          "sha256_16": "6d7c8d43c609bd49",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53901,
+          "gzip_bytes": 53972,
           "raw_bytes": 108016,
-          "sha256_16": "ea16e6bbb228b359",
+          "sha256_16": "718fcb5ecb374f9f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51544,
+          "gzip_bytes": 51567,
           "raw_bytes": 108016,
-          "sha256_16": "7ae1d0fc2fe59b47",
+          "sha256_16": "b550a8ddb9b22081",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51506,
+          "gzip_bytes": 51501,
           "raw_bytes": 108016,
-          "sha256_16": "fa086dbe23818fe1",
+          "sha256_16": "445469b0df394463",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/earth__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51652,
+          "gzip_bytes": 51625,
           "raw_bytes": 108016,
-          "sha256_16": "9d38f537e815bebf",
+          "sha256_16": "1a64342bed90149d",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6393,90 +6395,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55433,
+          "gzip_bytes": 55367,
           "raw_bytes": 108016,
-          "sha256_16": "c473813ecef1a8d5",
+          "sha256_16": "1fc6413d3498715b",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50156,
+          "gzip_bytes": 51055,
           "raw_bytes": 108016,
-          "sha256_16": "95817994b738f0f4",
+          "sha256_16": "69cd79fd33abb124",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51439,
+          "gzip_bytes": 50446,
           "raw_bytes": 108016,
-          "sha256_16": "53000b0954b5de48",
+          "sha256_16": "6703d9dd8a0878c8",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55378,
+          "gzip_bytes": 55330,
           "raw_bytes": 108016,
-          "sha256_16": "89590f14f2284a18",
+          "sha256_16": "280bf2b7922a35c3",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52196,
+          "gzip_bytes": 52166,
           "raw_bytes": 108016,
-          "sha256_16": "ebe026153aae0662",
+          "sha256_16": "b5b69eac8f8bc232",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51084,
+          "gzip_bytes": 51154,
           "raw_bytes": 108016,
-          "sha256_16": "cf5fb5de78eedf35",
+          "sha256_16": "21b1e1309935dbd6",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54045,
+          "gzip_bytes": 54048,
           "raw_bytes": 108016,
-          "sha256_16": "95d85eda0418462f",
+          "sha256_16": "760553fb7945dfde",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51542,
+          "gzip_bytes": 51531,
           "raw_bytes": 108016,
-          "sha256_16": "aab03361ad2d504f",
+          "sha256_16": "ecb6af5cd3045708",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51839,
+          "gzip_bytes": 51826,
           "raw_bytes": 108016,
-          "sha256_16": "d5069100c5844a48",
+          "sha256_16": "04e6fc1acad9927e",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/water__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51551,
+          "gzip_bytes": 51489,
           "raw_bytes": 108016,
-          "sha256_16": "1f5ed02054d0523d",
+          "sha256_16": "33da7743e3003e60",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6485,90 +6487,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55354,
+          "gzip_bytes": 55296,
           "raw_bytes": 108016,
-          "sha256_16": "90e31d13f66c1a63",
+          "sha256_16": "1fbd55c1362704e5",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50162,
+          "gzip_bytes": 51028,
           "raw_bytes": 108016,
-          "sha256_16": "ece5e9568fe0c778",
+          "sha256_16": "3c86c8688ba856db",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52344,
+          "gzip_bytes": 51449,
           "raw_bytes": 108016,
-          "sha256_16": "55d8aa122cf1a7ff",
+          "sha256_16": "b2c72e5471d5f63f",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55567,
+          "gzip_bytes": 55565,
           "raw_bytes": 108016,
-          "sha256_16": "c35926f6ed0b5b11",
+          "sha256_16": "7734b535d5ad88dd",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52764,
+          "gzip_bytes": 52747,
           "raw_bytes": 108016,
-          "sha256_16": "b1d2360c98ac9155",
+          "sha256_16": "39853a734d15dbba",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51394,
+          "gzip_bytes": 51453,
           "raw_bytes": 108016,
-          "sha256_16": "58f66e71e3cec911",
+          "sha256_16": "873d962a435fe257",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 54165,
+          "gzip_bytes": 54215,
           "raw_bytes": 108016,
-          "sha256_16": "3ef32485c3ef7bb4",
+          "sha256_16": "555528cc06dc4d70",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51492,
+          "gzip_bytes": 51502,
           "raw_bytes": 108016,
-          "sha256_16": "1287b3b6a5f0a968",
+          "sha256_16": "fdf28c8bfe14af77",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51818,
+          "gzip_bytes": 51816,
           "raw_bytes": 108016,
-          "sha256_16": "bf26891c438829db",
+          "sha256_16": "0f6bfdfc7e074056",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "風属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/fire__wind.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51620,
+          "gzip_bytes": 51550,
           "raw_bytes": 108016,
-          "sha256_16": "23b0155fcdbf9309",
+          "sha256_16": "52317fc7cf0d22ea",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -6577,90 +6579,90 @@
         "生命": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__life.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55397,
+          "gzip_bytes": 55352,
           "raw_bytes": 108016,
-          "sha256_16": "54025039df27d91a",
+          "sha256_16": "02ab32c2763c0685",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "気合": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__ki.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 50121,
+          "gzip_bytes": 51020,
           "raw_bytes": 108016,
-          "sha256_16": "05b362bfe1d97724",
+          "sha256_16": "c07918aa8acb96f5",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "腕力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__str.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51681,
+          "gzip_bytes": 50809,
           "raw_bytes": 108016,
-          "sha256_16": "4b41fc4180a4abb0",
+          "sha256_16": "ebac845e149fac98",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "耐久力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__vit.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 55247,
+          "gzip_bytes": 55197,
           "raw_bytes": 108016,
-          "sha256_16": "bd7a0eaf442e44d0",
+          "sha256_16": "fed5dde57eefa203",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "器用さ": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__dex.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 52468,
+          "gzip_bytes": 52399,
           "raw_bytes": 108016,
-          "sha256_16": "52a787d4a7ff41e4",
+          "sha256_16": "fb5bd316222c4aca",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "知力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__int.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51465,
+          "gzip_bytes": 51534,
           "raw_bytes": 108016,
-          "sha256_16": "7af7c40642388cad",
+          "sha256_16": "378e7a7b876424c9",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "魅力": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__cha.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 53709,
+          "gzip_bytes": 53776,
           "raw_bytes": 108016,
-          "sha256_16": "1726764b3406b82a",
+          "sha256_16": "1f2d2061dc8ada17",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "土属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__earth.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51621,
+          "gzip_bytes": 51607,
           "raw_bytes": 108016,
-          "sha256_16": "ede013fae44b0652",
+          "sha256_16": "a444bce4f0730e95",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "水属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__water.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51554,
+          "gzip_bytes": 51514,
           "raw_bytes": 108016,
-          "sha256_16": "dbcc0e4b7853e24c",
+          "sha256_16": "d673df892a5eca4c",
           "record_size": 54,
           "limit_per_formation": 500
         },
         "火属性": {
           "file": "data/compact_search_v2/recommend_sum_top/normal/wind__fire.bin.gz",
           "rows": 2000,
-          "gzip_bytes": 51632,
+          "gzip_bytes": 51606,
           "raw_bytes": 108016,
-          "sha256_16": "3705dfb977a8978d",
+          "sha256_16": "e9b121123689f8e7",
           "record_size": 54,
           "limit_per_formation": 500
         }
@@ -7689,81 +7691,81 @@
         "file": "data/compact_search_v2/fullmax_recommend/normal/life.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 104656,
+        "gzip_bytes": 104706,
         "raw_bytes": 160016,
-        "sha256_16": "2e0de6a071e84b39"
+        "sha256_16": "fbb52309239953ac"
       },
       "気合": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/ki.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 90277,
+        "gzip_bytes": 93238,
         "raw_bytes": 160016,
-        "sha256_16": "6d8c4460db732778"
+        "sha256_16": "423d5c91c5bcdf8a"
       },
       "腕力": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/str.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 83916,
+        "gzip_bytes": 83000,
         "raw_bytes": 160016,
-        "sha256_16": "dbfc552eca579310"
+        "sha256_16": "07ae7c5338a58dde"
       },
       "耐久力": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/vit.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 93836,
+        "gzip_bytes": 94131,
         "raw_bytes": 160016,
-        "sha256_16": "a4f96085c7586fd7"
+        "sha256_16": "c921dcfba17c9e57"
       },
       "器用さ": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/dex.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 97495,
+        "gzip_bytes": 97529,
         "raw_bytes": 160016,
-        "sha256_16": "a0b9c3cf41b02071"
+        "sha256_16": "42de52346ff3051f"
       },
       "知力": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/int.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 96687,
+        "gzip_bytes": 96715,
         "raw_bytes": 160016,
-        "sha256_16": "42f834edd0b0dee3"
+        "sha256_16": "28c4bf596f80cb07"
       },
       "魅力": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/cha.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 97390,
+        "gzip_bytes": 97401,
         "raw_bytes": 160016,
-        "sha256_16": "ab2e28f3a904c616"
+        "sha256_16": "ecbefcfae224a246"
       },
       "土属性": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/earth.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 93643,
+        "gzip_bytes": 93659,
         "raw_bytes": 160016,
-        "sha256_16": "418206ad35908c0f"
+        "sha256_16": "420bc7fd63f0848e"
       },
       "水属性": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/water.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 93627,
+        "gzip_bytes": 93647,
         "raw_bytes": 160016,
-        "sha256_16": "cdfe7e7dc4d49816"
+        "sha256_16": "9f72a73920d13ef5"
       },
       "火属性": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/fire.bin.gz",
         "rows": 2000,
         "record_size": 80,
-        "gzip_bytes": 94395,
+        "gzip_bytes": 94382,
         "raw_bytes": 160016,
-        "sha256_16": "8a11e46e1f793c3b"
+        "sha256_16": "1bcbdcfd2b400076"
       },
       "風属性": {
         "file": "data/compact_search_v2/fullmax_recommend/normal/wind.bin.gz",
@@ -7771,7 +7773,7 @@
         "record_size": 80,
         "gzip_bytes": 92741,
         "raw_bytes": 160016,
-        "sha256_16": "0d30345926d5ec5b"
+        "sha256_16": "6e230c71438e7518"
       }
     },
     "grade3": {
@@ -7872,81 +7874,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 94623,
+          "gzip_bytes": 95674,
           "raw_bytes": 160016,
-          "sha256_16": "55f3c8e5717244f2"
+          "sha256_16": "d6179e7e0de80524"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103598,
+          "gzip_bytes": 102370,
           "raw_bytes": 160016,
-          "sha256_16": "506140a23185935e"
+          "sha256_16": "bba2f492c4da2277"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104113,
+          "gzip_bytes": 104001,
           "raw_bytes": 160016,
-          "sha256_16": "d7d40a5b9ee33b50"
+          "sha256_16": "2050d472a1d504ef"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104863,
+          "gzip_bytes": 104828,
           "raw_bytes": 160016,
-          "sha256_16": "925f43dc3920207c"
+          "sha256_16": "3d5d0dbe5aa69759"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104126,
+          "gzip_bytes": 104101,
           "raw_bytes": 160016,
-          "sha256_16": "b50260d803bfaf09"
+          "sha256_16": "643fbd01064fdc5d"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103505,
+          "gzip_bytes": 103445,
           "raw_bytes": 160016,
-          "sha256_16": "7224ad7d55babc9c"
+          "sha256_16": "3bcfd30dd0027a08"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103886,
+          "gzip_bytes": 103876,
           "raw_bytes": 160016,
-          "sha256_16": "ea33bf6ab22501f1"
+          "sha256_16": "fbf04e23e76aa5f4"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103646,
+          "gzip_bytes": 103621,
           "raw_bytes": 160016,
-          "sha256_16": "fd143b209ee8d7ea"
+          "sha256_16": "849357031d3dc176"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103832,
+          "gzip_bytes": 103819,
           "raw_bytes": 160016,
-          "sha256_16": "cffe0ede02e8d8f2"
+          "sha256_16": "f6294facffa9d2e1"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/life__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103669,
+          "gzip_bytes": 103644,
           "raw_bytes": 160016,
-          "sha256_16": "f0ece8d8f003f46e"
+          "sha256_16": "0dfb58d9270a4c12"
         }
       },
       "気合": {
@@ -7954,81 +7956,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 94643,
+          "gzip_bytes": 95669,
           "raw_bytes": 160016,
-          "sha256_16": "9242e0ade937be71"
+          "sha256_16": "2c9b5fc5e480fbee"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 89342,
+          "gzip_bytes": 92205,
           "raw_bytes": 160016,
-          "sha256_16": "ce0fdfa48ce11601"
+          "sha256_16": "ed439f5d5cd0d402"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91267,
+          "gzip_bytes": 93741,
           "raw_bytes": 160016,
-          "sha256_16": "ec4af692f691e9ab"
+          "sha256_16": "4a5f1ef9edb5d382"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 89846,
+          "gzip_bytes": 92745,
           "raw_bytes": 160016,
-          "sha256_16": "076b55c938988f56"
+          "sha256_16": "489063f4ddbf7bac"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91480,
+          "gzip_bytes": 93141,
           "raw_bytes": 160016,
-          "sha256_16": "7ac4f3a8a22d70a9"
+          "sha256_16": "9a9d891d6fe654ec"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92016,
+          "gzip_bytes": 94901,
           "raw_bytes": 160016,
-          "sha256_16": "53b20f9c14ddf119"
+          "sha256_16": "cc683a8a5d790184"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91505,
+          "gzip_bytes": 93783,
           "raw_bytes": 160016,
-          "sha256_16": "d449632ba8c53064"
+          "sha256_16": "35107e96370c23d5"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91476,
+          "gzip_bytes": 93829,
           "raw_bytes": 160016,
-          "sha256_16": "6b5a344f09109f01"
+          "sha256_16": "226b94aae1020961"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91478,
+          "gzip_bytes": 93763,
           "raw_bytes": 160016,
-          "sha256_16": "9926184df47b49c8"
+          "sha256_16": "678ba850f2ea3dc4"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/ki__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91463,
+          "gzip_bytes": 93725,
           "raw_bytes": 160016,
-          "sha256_16": "203958d2a4cb58b9"
+          "sha256_16": "ad15e2bceffbd328"
         }
       },
       "腕力": {
@@ -8036,81 +8038,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103627,
+          "gzip_bytes": 102373,
           "raw_bytes": 160016,
-          "sha256_16": "e0e91910ce6ac97a"
+          "sha256_16": "cb916b6c2014db10"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 89318,
+          "gzip_bytes": 92209,
           "raw_bytes": 160016,
-          "sha256_16": "dd31aa671882af75"
+          "sha256_16": "1b0704c91144bc56"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 87798,
+          "gzip_bytes": 86488,
           "raw_bytes": 160016,
-          "sha256_16": "f7a2941c723753ca"
+          "sha256_16": "4a4c3cf02d45676b"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91879,
+          "gzip_bytes": 90813,
           "raw_bytes": 160016,
-          "sha256_16": "e2f80fea8c2f1920"
+          "sha256_16": "31748c4a1afc6bfc"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98780,
+          "gzip_bytes": 98258,
           "raw_bytes": 160016,
-          "sha256_16": "80bd0f60b123e866"
+          "sha256_16": "eb779d03b841ad35"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92220,
+          "gzip_bytes": 91738,
           "raw_bytes": 160016,
-          "sha256_16": "c0c91fb3eb5fd564"
+          "sha256_16": "79a2555c755962a5"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99053,
+          "gzip_bytes": 98933,
           "raw_bytes": 160016,
-          "sha256_16": "ae32b879424f7b94"
+          "sha256_16": "3a4aa6fe28a1e98e"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99084,
+          "gzip_bytes": 98779,
           "raw_bytes": 160016,
-          "sha256_16": "f6e5071ff079c8ce"
+          "sha256_16": "c044570bf3021623"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99113,
+          "gzip_bytes": 98924,
           "raw_bytes": 160016,
-          "sha256_16": "c8b95a24feae945c"
+          "sha256_16": "ecb016ebbc162efd"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/str__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99016,
+          "gzip_bytes": 98730,
           "raw_bytes": 160016,
-          "sha256_16": "5d92085be91a222f"
+          "sha256_16": "5a9d53938ad56d90"
         }
       },
       "耐久力": {
@@ -8118,81 +8120,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104133,
+          "gzip_bytes": 104029,
           "raw_bytes": 160016,
-          "sha256_16": "27be37eb66a5d78e"
+          "sha256_16": "1aaccf3b4907e8be"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91268,
+          "gzip_bytes": 93772,
           "raw_bytes": 160016,
-          "sha256_16": "a92465e0e91226e8"
+          "sha256_16": "ff83b7c5f7fcb8b4"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 87843,
+          "gzip_bytes": 86585,
           "raw_bytes": 160016,
-          "sha256_16": "f1128ace65022dc1"
+          "sha256_16": "0347ede0170541b3"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97384,
+          "gzip_bytes": 97337,
           "raw_bytes": 160016,
-          "sha256_16": "c6050405f4596e69"
+          "sha256_16": "da6f3e91f0b54e96"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 101462,
+          "gzip_bytes": 101514,
           "raw_bytes": 160016,
-          "sha256_16": "131cca73afa5aa1b"
+          "sha256_16": "ec0284a0b0b03c79"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98865,
+          "gzip_bytes": 99046,
           "raw_bytes": 160016,
-          "sha256_16": "b9725d4fadacffa9"
+          "sha256_16": "098cc72004d978d2"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98586,
+          "gzip_bytes": 98567,
           "raw_bytes": 160016,
-          "sha256_16": "b4ec28515a2d0b24"
+          "sha256_16": "640a4cafb5575472"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97771,
+          "gzip_bytes": 97761,
           "raw_bytes": 160016,
-          "sha256_16": "11e98c634f8fc9a7"
+          "sha256_16": "d51244bbed600917"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98153,
+          "gzip_bytes": 98199,
           "raw_bytes": 160016,
-          "sha256_16": "bdd1fd5c929fda45"
+          "sha256_16": "dd2cbd6570fcf56d"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/vit__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97862,
+          "gzip_bytes": 97871,
           "raw_bytes": 160016,
-          "sha256_16": "8dcd170e31493dd7"
+          "sha256_16": "12325500b45a0da3"
         }
       },
       "器用さ": {
@@ -8200,81 +8202,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104867,
+          "gzip_bytes": 104846,
           "raw_bytes": 160016,
-          "sha256_16": "eb3d1fef10f41f13"
+          "sha256_16": "a0b9b302b6e33453"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 89839,
+          "gzip_bytes": 92733,
           "raw_bytes": 160016,
-          "sha256_16": "b0d910924a7b5ae0"
+          "sha256_16": "a9d638cad6c440ae"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91922,
+          "gzip_bytes": 90844,
           "raw_bytes": 160016,
-          "sha256_16": "9eed3bbb0cb13e9a"
+          "sha256_16": "45fc961f8ebe0d57"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97312,
+          "gzip_bytes": 97293,
           "raw_bytes": 160016,
-          "sha256_16": "3998dbe217429836"
+          "sha256_16": "03be0a778f54a837"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 96538,
+          "gzip_bytes": 96525,
           "raw_bytes": 160016,
-          "sha256_16": "3e4a8be51c9b0517"
+          "sha256_16": "3bfe3e2349c4da91"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97228,
+          "gzip_bytes": 97310,
           "raw_bytes": 160016,
-          "sha256_16": "9e709ed415e188d8"
+          "sha256_16": "6c51f43ab7baadbd"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95272,
+          "gzip_bytes": 95269,
           "raw_bytes": 160016,
-          "sha256_16": "fe2dddd78973d44b"
+          "sha256_16": "d3d303e6f977f7e8"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95189,
+          "gzip_bytes": 95208,
           "raw_bytes": 160016,
-          "sha256_16": "09c825ee2bb0be5a"
+          "sha256_16": "4932674400bd2ea9"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95535,
+          "gzip_bytes": 95543,
           "raw_bytes": 160016,
-          "sha256_16": "7ff6d371432e3cd3"
+          "sha256_16": "3724fea285a87321"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/dex__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 94981,
+          "gzip_bytes": 94983,
           "raw_bytes": 160016,
-          "sha256_16": "05921fde00202122"
+          "sha256_16": "900696b84439d3c8"
         }
       },
       "知力": {
@@ -8282,81 +8284,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 104136,
+          "gzip_bytes": 104111,
           "raw_bytes": 160016,
-          "sha256_16": "9ba52f2e02d96eda"
+          "sha256_16": "b4a71dd668d13cb8"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91461,
+          "gzip_bytes": 93149,
           "raw_bytes": 160016,
-          "sha256_16": "25a50a8370f90c65"
+          "sha256_16": "2fc12e6e674fad55"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98892,
+          "gzip_bytes": 98293,
           "raw_bytes": 160016,
-          "sha256_16": "b9d260d9317de675"
+          "sha256_16": "00515923913e259f"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 101481,
+          "gzip_bytes": 101511,
           "raw_bytes": 160016,
-          "sha256_16": "0d1ff7ad683df8ad"
+          "sha256_16": "da4c92382f6f93b0"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 96554,
+          "gzip_bytes": 96548,
           "raw_bytes": 160016,
-          "sha256_16": "d59383da5c236e38"
+          "sha256_16": "02b9b3c2921b67df"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97667,
+          "gzip_bytes": 97649,
           "raw_bytes": 160016,
-          "sha256_16": "1aa9eb10019547c6"
+          "sha256_16": "c6ae2dae11002fea"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92110,
+          "gzip_bytes": 92214,
           "raw_bytes": 160016,
-          "sha256_16": "98bec1bda6876801"
+          "sha256_16": "33e8cdd54eb5ade1"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91799,
+          "gzip_bytes": 91851,
           "raw_bytes": 160016,
-          "sha256_16": "4accddc8d334e717"
+          "sha256_16": "285971cfe93d54a3"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92427,
+          "gzip_bytes": 92559,
           "raw_bytes": 160016,
-          "sha256_16": "d3ccbbc32440cc0c"
+          "sha256_16": "a0c801d2e4719727"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/int__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92579,
+          "gzip_bytes": 92660,
           "raw_bytes": 160016,
-          "sha256_16": "e1116f2922d4aaa7"
+          "sha256_16": "534b65b2e0555a98"
         }
       },
       "魅力": {
@@ -8364,81 +8366,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103517,
+          "gzip_bytes": 103467,
           "raw_bytes": 160016,
-          "sha256_16": "ef6543a56d8fed12"
+          "sha256_16": "4dbb4e8e6e187fdb"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92023,
+          "gzip_bytes": 94954,
           "raw_bytes": 160016,
-          "sha256_16": "4cbd2c9ccc321223"
+          "sha256_16": "bba3e5a79efe1860"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92236,
+          "gzip_bytes": 91724,
           "raw_bytes": 160016,
-          "sha256_16": "678382b739b66844"
+          "sha256_16": "7170073033460c03"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98868,
+          "gzip_bytes": 99032,
           "raw_bytes": 160016,
-          "sha256_16": "ae0c57a7e8b38d96"
+          "sha256_16": "fa7c6b83b7652c59"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97255,
+          "gzip_bytes": 97316,
           "raw_bytes": 160016,
-          "sha256_16": "e20188de6d83225b"
+          "sha256_16": "672cd0f6a9cb70e1"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97710,
+          "gzip_bytes": 97705,
           "raw_bytes": 160016,
-          "sha256_16": "8c6260aa5eb04974"
+          "sha256_16": "dd575c0dd70fd97a"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99813,
+          "gzip_bytes": 99792,
           "raw_bytes": 160016,
-          "sha256_16": "51ff962e83b7d13b"
+          "sha256_16": "f402de0ee71b3352"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99830,
+          "gzip_bytes": 99791,
           "raw_bytes": 160016,
-          "sha256_16": "d73025bd4635fe51"
+          "sha256_16": "ec26dc20877a7b70"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99791,
+          "gzip_bytes": 99783,
           "raw_bytes": 160016,
-          "sha256_16": "e358c943b0b6141f"
+          "sha256_16": "4b7f8d50475a1962"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/cha__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99292,
+          "gzip_bytes": 99285,
           "raw_bytes": 160016,
-          "sha256_16": "a0fa7bca663aa9b8"
+          "sha256_16": "64cd4a559b474d33"
         }
       },
       "土属性": {
@@ -8446,81 +8448,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103844,
+          "gzip_bytes": 103831,
           "raw_bytes": 160016,
-          "sha256_16": "edff02c74abdc7ee"
+          "sha256_16": "186438429d5858a5"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91491,
+          "gzip_bytes": 93769,
           "raw_bytes": 160016,
-          "sha256_16": "41bb5cd8a7e3ea1c"
+          "sha256_16": "70cf98fda30733ab"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99092,
+          "gzip_bytes": 98985,
           "raw_bytes": 160016,
-          "sha256_16": "290cba1324334eab"
+          "sha256_16": "c089fb0d3cf25cc3"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98589,
+          "gzip_bytes": 98548,
           "raw_bytes": 160016,
-          "sha256_16": "ad0ed929c8ffab0d"
+          "sha256_16": "b3cd0eaffecb15c8"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95212,
+          "gzip_bytes": 95205,
           "raw_bytes": 160016,
-          "sha256_16": "5caf45ba916b73f3"
+          "sha256_16": "ba9ffc7fc321b6f6"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92171,
+          "gzip_bytes": 92231,
           "raw_bytes": 160016,
-          "sha256_16": "43012b18a0ca860d"
+          "sha256_16": "31883b1e75ed2c8a"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99790,
+          "gzip_bytes": 99757,
           "raw_bytes": 160016,
-          "sha256_16": "7795b5dd97fd85d4"
+          "sha256_16": "8eceb81aedef5a55"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93143,
+          "gzip_bytes": 93167,
           "raw_bytes": 160016,
-          "sha256_16": "4abf7fd60835d79a"
+          "sha256_16": "d4edb85c460ccb5c"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93476,
+          "gzip_bytes": 93475,
           "raw_bytes": 160016,
-          "sha256_16": "83f3bfbfcdfc690d"
+          "sha256_16": "6cec0bbe59578581"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/earth__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93489,
+          "gzip_bytes": 93490,
           "raw_bytes": 160016,
-          "sha256_16": "a97adc02090ba8d5"
+          "sha256_16": "ae34a4977312857b"
         }
       },
       "水属性": {
@@ -8528,81 +8530,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103632,
+          "gzip_bytes": 103617,
           "raw_bytes": 160016,
-          "sha256_16": "f05bd56def56c45e"
+          "sha256_16": "1a20d8d7a57a271b"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91533,
+          "gzip_bytes": 93850,
           "raw_bytes": 160016,
-          "sha256_16": "69ebf62643d0ff00"
+          "sha256_16": "3daef166aaa055bf"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99090,
+          "gzip_bytes": 98804,
           "raw_bytes": 160016,
-          "sha256_16": "b4b2f955161b17c8"
+          "sha256_16": "ff3bcce7b255730d"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97763,
+          "gzip_bytes": 97749,
           "raw_bytes": 160016,
-          "sha256_16": "9c38ef0d8ffa98f1"
+          "sha256_16": "6a7025750e654218"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95128,
+          "gzip_bytes": 95149,
           "raw_bytes": 160016,
-          "sha256_16": "4164b818c7e6ce57"
+          "sha256_16": "4e203be637db5aaf"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91855,
+          "gzip_bytes": 91911,
           "raw_bytes": 160016,
-          "sha256_16": "6afc824dd7272d71"
+          "sha256_16": "97c1eb2d2180306c"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99831,
+          "gzip_bytes": 99810,
           "raw_bytes": 160016,
-          "sha256_16": "7630262ca4968d55"
+          "sha256_16": "72ded8d0e74b06d1"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93188,
+          "gzip_bytes": 93213,
           "raw_bytes": 160016,
-          "sha256_16": "8b2dad72d5e0fe0d"
+          "sha256_16": "2da80d6e6683f441"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93812,
+          "gzip_bytes": 93814,
           "raw_bytes": 160016,
-          "sha256_16": "b84826426ea0fdb9"
+          "sha256_16": "672f61c185670769"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/water__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93099,
+          "gzip_bytes": 93110,
           "raw_bytes": 160016,
-          "sha256_16": "b836afe11de202ad"
+          "sha256_16": "bf7eef2ebd17c863"
         }
       },
       "火属性": {
@@ -8610,81 +8612,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103858,
+          "gzip_bytes": 103844,
           "raw_bytes": 160016,
-          "sha256_16": "e8ba6eb9164ab93e"
+          "sha256_16": "868bd47cbc07a1c6"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91518,
+          "gzip_bytes": 93759,
           "raw_bytes": 160016,
-          "sha256_16": "ea6fb6dc6ff267ac"
+          "sha256_16": "e4bfafdb0b8afef3"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99223,
+          "gzip_bytes": 99016,
           "raw_bytes": 160016,
-          "sha256_16": "f9270fad7853e81d"
+          "sha256_16": "6e3ed96b3f716286"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98163,
+          "gzip_bytes": 98183,
           "raw_bytes": 160016,
-          "sha256_16": "950f620d8a82aa89"
+          "sha256_16": "3abeac7106964efc"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 95476,
+          "gzip_bytes": 95474,
           "raw_bytes": 160016,
-          "sha256_16": "c67ad69896fe9e3f"
+          "sha256_16": "83b1c42fd6ccd839"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92473,
+          "gzip_bytes": 92575,
           "raw_bytes": 160016,
-          "sha256_16": "58faf429adf9dfbf"
+          "sha256_16": "d899f6e7224d28b9"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99783,
+          "gzip_bytes": 99800,
           "raw_bytes": 160016,
-          "sha256_16": "80aefe4a37a8f2a7"
+          "sha256_16": "6ebd79f932ffd93b"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93437,
+          "gzip_bytes": 93432,
           "raw_bytes": 160016,
-          "sha256_16": "95c9dbdbe07efe1b"
+          "sha256_16": "ae46cb6c99014f87"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93806,
+          "gzip_bytes": 93808,
           "raw_bytes": 160016,
-          "sha256_16": "a3acfdb22a26a1ab"
+          "sha256_16": "7452115ca2de78a5"
         },
         "風属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/fire__wind.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93535,
+          "gzip_bytes": 93554,
           "raw_bytes": 160016,
-          "sha256_16": "6db73608335a22fb"
+          "sha256_16": "d193c77d910146de"
         }
       },
       "風属性": {
@@ -8692,81 +8694,81 @@
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__life.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 103656,
+          "gzip_bytes": 103633,
           "raw_bytes": 160016,
-          "sha256_16": "48db8765411601a9"
+          "sha256_16": "dca408b8658264aa"
         },
         "気合": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__ki.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 91481,
+          "gzip_bytes": 93717,
           "raw_bytes": 160016,
-          "sha256_16": "e7277015b7f54222"
+          "sha256_16": "bc99de4a1cd053f2"
         },
         "腕力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__str.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 98995,
+          "gzip_bytes": 98717,
           "raw_bytes": 160016,
-          "sha256_16": "dde90bde4a716ca7"
+          "sha256_16": "577efb4bc04f09f2"
         },
         "耐久力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__vit.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 97813,
+          "gzip_bytes": 97831,
           "raw_bytes": 160016,
-          "sha256_16": "83bf88c5f0d8b476"
+          "sha256_16": "304b59c9ba054aed"
         },
         "器用さ": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__dex.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 94955,
+          "gzip_bytes": 94959,
           "raw_bytes": 160016,
-          "sha256_16": "d2d45f59e2c3d74a"
+          "sha256_16": "34c261d05b816014"
         },
         "知力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__int.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 92536,
+          "gzip_bytes": 92630,
           "raw_bytes": 160016,
-          "sha256_16": "cb0bd3eb8ee952fb"
+          "sha256_16": "b61d2a91d409fc30"
         },
         "魅力": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__cha.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 99179,
+          "gzip_bytes": 99191,
           "raw_bytes": 160016,
-          "sha256_16": "bf1960ba8d3ae1aa"
+          "sha256_16": "eec44036ef7a29cb"
         },
         "土属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__earth.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93447,
+          "gzip_bytes": 93451,
           "raw_bytes": 160016,
-          "sha256_16": "d416d855124b420d"
+          "sha256_16": "1d121c9861651902"
         },
         "水属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__water.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93133,
+          "gzip_bytes": 93148,
           "raw_bytes": 160016,
-          "sha256_16": "551f6853adc692f8"
+          "sha256_16": "0653206d6d6337b6"
         },
         "火属性": {
           "file": "data/compact_search_v2/fullmax_recommend/normal/wind__fire.bin.gz",
           "rows": 2000,
           "record_size": 80,
-          "gzip_bytes": 93544,
+          "gzip_bytes": 93564,
           "raw_bytes": 160016,
-          "sha256_16": "7daf7da5d39c9f89"
+          "sha256_16": "9f461ce323f7b40f"
         }
       }
     },
