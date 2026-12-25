@@ -1132,21 +1132,21 @@ function getArrow(key){
   return sortAsc ? " ▲" : " ▼";
 }
 
-/* ★追加：除外判定 */
+/* ★追加：除外判定（CSVの番号が変わっても影響されないよう名前で判定） */
+const EXCLUDE_NAMES={
+  excludeA:["八幡神の武運","来方神の豊穣","辰年盛運","祝祭の加護","大黒天の招福"],
+  excludeB:["英雄無敵","当世英雄"],
+  excludeC:["忠勇義烈・弐","才智覚醒・弐","怪力無双・弐","忠勇義烈","才智覚醒","怪力無双","才智の秘奥","怪力の秘奥","忠勇の秘奥"]
+};
+
 function isExcluded(num){
-  num = parseInt(num,10) || 0;
+  const d=baseData.find(x=>x["番号"]==num);
+  if(!d)return false;
+  const name=String(d["九十九の力"]||"").trim();
 
-  if(document.getElementById("excludeA").checked){
-    if([1,9,10,30].includes(num)) return true;
-  }
-  if(document.getElementById("excludeB").checked){
-    if([2,29].includes(num)) return true;
-  }
-  if(document.getElementById("excludeC").checked){
-    if([17,18,19,149,150,151].includes(num)) return true;
-  }
-
-  return false;
+  return Object.entries(EXCLUDE_NAMES).some(([id,names])=>
+    document.getElementById(id).checked && names.includes(name)
+  );
 }
 
 /* ★追加：除外に合わせて選択解除 */
@@ -1168,7 +1168,7 @@ function updateExcludeLabels(){
 function onExcludeChange(){
   syncExcludedSelected();
   updateExcludeLabels();
-  showTop();
+  render();
 }
 function resetTsukumoSelection(){
   selected = [];
