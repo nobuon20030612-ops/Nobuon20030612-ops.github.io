@@ -1,24 +1,19 @@
 {
   "schema": "jinpo-next-phase2-auto-update/v2",
   "source_file": "source-next/英傑一覧.csv",
-  "updated_at": "2026-12-02",
-  "last_added_hero": "安東愛季",
+  "updated_at": "2026-12-26",
+  "last_added_hero": "加藤清正(未)",
   "new_registration_only": true,
   "new_heroes": [
     {
-      "番号": 399,
-      "internal_id": "EIK_0407",
-      "英傑名": "山本勘助(探究)"
+      "番号": 402,
+      "internal_id": "EIK_0410",
+      "英傑名": "高台院(未)"
     },
     {
-      "番号": 400,
-      "internal_id": "EIK_0408",
-      "英傑名": "高山右近"
-    },
-    {
-      "番号": 401,
-      "internal_id": "EIK_0409",
-      "英傑名": "安東愛季"
+      "番号": 403,
+      "internal_id": "EIK_0411",
+      "英傑名": "加藤清正(未)"
     }
   ],
   "changed_existing": [],
@@ -52,8 +47,8 @@
         "counts": {}
       }
     },
-    "full_records": 4044242,
-    "seconds": 115.413,
+    "full_records": 4208340,
+    "seconds": 162.658,
     "full_regeneration": true,
     "generation_mode": "full_current_source_only",
     "source_of_truth_only": true
