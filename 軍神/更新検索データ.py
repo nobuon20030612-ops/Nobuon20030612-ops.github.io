@@ -833,9 +833,9 @@ def verify_input_provenance(rs, profiles):
     if missing:
         raise FileNotFoundError('検証入力が不足: '+', '.join(missing)+
                                 '。旧差分ZIPだけでの実行は不可。必要な検証JSONを配置してください。')
-    assert len(rs)==114 and len(profiles)==215, ('受領した114柱/215構成と不一致',len(rs),len(profiles))
+    assert len(rs)==115 and len(profiles)==215, ('受領した115柱/215構成と不一致',len(rs),len(profiles))
     byid={x['id']:x for x in rs}
-    assert len(byid)==114
+    assert len(byid)==115
     # 設定可でも「Lv50/1固定」の実能力が不明なら検索計算へ入れない。
     for no,level in [(7,50),(94,1)]:
         r=byid[no]
@@ -847,9 +847,9 @@ def verify_input_provenance(rs, profiles):
         assert r['level']==80 and r['active'] and all(v is not None for v in r['values']), ('固定Lv80欠損',no)
     # 育成用4柱は通常CSVの114柱に混ぜない（設定不可のHTML側資料で独立）。
     assert all(r['name'] not in {'三貴神','天照','彦星','織姫'} for r in rs)
-    assert sum(r['active'] for r in rs)==112
+    assert sum(r['active'] for r in rs)==113
     assert all(r['source'].strip() for r in rs), '入手欄の空欄あり。ユーザー最新版CSVを再確認してください'
-    print('育成区分・受領CSV：通常109柱／固定Lv80 3柱／固定Lv50・1 未実数2柱。入手空欄なし')
+    print('育成区分・受領CSV：通常110柱／固定Lv80 3柱／固定Lv50・1 未実数2柱。入手空欄なし')
 
 def main():
     ap=argparse.ArgumentParser()

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "signature": "89843596d16dba47d6b847682bedcfb0b9de466c5555142b7ed96c352be0f9e3",
+  "signature": "b8497f9bfa46550f4b3c6d2f084f9a49c31b25c6812ce4be8a562d7127bb38f0",
   "rate_signature": "09a7cef760bc5b02b3ff69d2d64bb6a4fd5c0d84711d9908dbafc65edba49c8f",
   "hero_index": {
     "1": [
@@ -1682,6 +1682,21 @@
       14,
       12,
       29
+    ],
+    "119": [
+      119,
+      8,
+      960,
+      480,
+      40,
+      27,
+      29,
+      40,
+      40,
+      35,
+      31,
+      27,
+      39
     ]
   },
   "profiles": [
