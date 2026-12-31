@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <title>英傑一覧</title>
 <style>
-body{background:#000;color:#ccc;font-family:sans-serif;margin:0;padding:8px 16px 40px;}
+body{background:#000;color:#ccc;font-family:sans-serif;margin:0;padding:8px 16px 104px;}
 .title{text-align:center;font-size:40px;margin:12px 0;color:#ddd;}
 .top-buttons{display:flex;justify-content:flex-end;gap:10px;padding:12px 20px 0 0;box-sizing:border-box;}
 .top-reset,.top-zoom,.top-save,.top-back{padding:10px 20px;font-size:20px;border:2px solid #ff3b3b;color:#ff3b3b;background:rgba(0,0,0,0.6);cursor:pointer;transition:all .2s;}
@@ -52,8 +52,20 @@ button:active{transform:scale(.95);filter:brightness(1.4) drop-shadow(0 0 10px r
 table{width:100%;border-collapse:collapse;table-layout:fixed;}
 th,td{border:1px solid #333;padding:4px;text-align:center;font-size:11px;word-break:break-word;}
 th{cursor:pointer;background:#111;color:#ddd;}
+/* 入手欄は1行固定。全文はマウスを合わせて確認 */
+td.obtainCell{height:2.6em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#obtainTip{
+  position:fixed;z-index:1000000;pointer-events:none;box-sizing:border-box;
+  width:max-content;max-width:min(420px,calc(100vw - 16px));padding:10px 14px;
+  border:1px solid #d2b278;border-radius:5px;background:#161616;color:#fff;
+  font-size:16px;line-height:1.5;box-shadow:0 5px 18px #000b;
+  white-space:normal;overflow-wrap:anywhere;
+}
+#obtainTip[hidden],#obtainNotice[hidden]{display:none}
+#obtainDate{display:block;color:#ffda8a;font-weight:bold}
+#obtainNotice{color:#ffce89;font-size:15px;margin:8px 0;}
 tr:hover{background:#222;box-shadow:0 0 6px rgba(255,255,200,.5),0 0 12px rgba(255,230,120,.5);}
-.resultRank{width:42px}.numCol{width:46px}.costCol{width:45px}.nameCol{width:120px}.factorCol{width:82px}.weaponCol{width:72px}.skillNameCol{width:120px}.skillCol{width:130px}.statCol{width:55px;}
+.resultRank{width:42px}.numCol{width:46px}.costCol{width:45px}.nameCol{width:120px}.factorCol{width:82px}.obtainCol{width:clamp(108px,10vw,178px)}.weaponCol{width:72px}.skillNameCol{width:120px}.skillCol{width:130px}.statCol{width:55px;}
 .totalRow{background:#1e2f1e;font-weight:bold;}
 .sorted-col td{background:#2f3b2f!important;}
 *{cursor:pointer!important;}
@@ -117,6 +129,7 @@ body {
   <button type="button" class="fixed-zoom-btn fixed-zoom-in" onclick="changeEiketsuZoom(25)" title="25%拡大（最大300%）">拡大 ＋</button>
 </div>
 
+<div id="obtainTip" class="no-capture" role="tooltip" hidden><span id="obtainDate"></span><span id="obtainDetail"></span></div>
 <div id="zoomArea" style="zoom:100%;">
 <h1 class="title">英傑一覧</h1>
 
@@ -131,6 +144,7 @@ body {
 <div class="eiketsu-search-row">
   <input type="search" id="eiketsuNameSearch" class="eiketsu-search-input" placeholder="英傑名を検索（漢字・ひらがな1文字から）" autocomplete="off" aria-label="英傑名検索">
 </div>
+<div id="obtainNotice" role="status" hidden></div>
 <div id="eiketsuSearchResults" class="eiketsu-search-results hidden">
   <h3>検索結果（<span id="eiketsuSearchCount">0</span>件）</h3>
   <table id="eiketsuSearchResultTable"></table>
@@ -204,7 +218,8 @@ const viewColumns=[
   {key:"因子1"},
   {key:"因子2"},
   {key:"因子3"},
-  {key:"因子4"}
+  {key:"因子4"},
+  {key:"入手"}
 ];
 
 function resolveCsvKey(d,key){
@@ -257,7 +272,7 @@ function parseCSV(text){
   return rows;
 }
 async function loadCSV(){
-  const res=await fetch("./英傑一覧.csv");
+  const res=await fetch("./英傑一覧.csv",{cache:"no-store"});
   if(!res.ok) throw new Error("CSV読み込み失敗: "+res.status);
 
   const buffer = await res.arrayBuffer();
@@ -391,7 +406,7 @@ function renderRows(list,withRank=false){
     const key=c.key;
     const realKey=baseData.length?resolveCsvKey(baseData[0],key):key;
     const h=realKey;
-    const cls=(key==="番号"?"numCol":key==="コスト"?"costCol":key==="名前"?"nameCol":key.includes("因子")?"factorCol":key==="武器"?"weaponCol":key==="固有技能名"?"skillNameCol":skillCols.includes(key)?"skillCol":c.stat?"statCol":"");
+    const cls=(key==="番号"?"numCol":key==="コスト"?"costCol":key==="名前"?"nameCol":key.includes("因子")?"factorCol":key==="入手"?"obtainCol":key==="武器"?"weaponCol":key==="固有技能名"?"skillNameCol":skillCols.includes(key)?"skillCol":c.stat?"statCol":"");
     html+=`<th class="${cls}" onclick="${withRank?'':`setSort('${key}')`}">${h}${withRank?'':getArrow(key)}</th>`;
   });
   html+="</tr>";
@@ -400,6 +415,11 @@ function renderRows(list,withRank=false){
     if(withRank) html+=`<td>${idx+1}</td>`;
     viewColumns.forEach(c=>{
       const value=cellValue(d,c.key);
+      if(c.key==="入手"){
+        const text=escapeHTML(value);
+        html+=`<td class="obtainCell">${text}</td>`;
+        return;
+      }
       const skillStat=skillCols.includes(c.key)?getSkillTextStat(value):null;
       const colorStat=c.stat||skillStat;
       const style=colorStat?` style="color:${statColors[colorStat]}"`:"";
@@ -441,7 +461,7 @@ function renderEiketsuSearchRows(list){
   viewColumns.forEach(c=>{
     const key=c.key;
     const realKey=baseData.length?resolveCsvKey(baseData[0],key):key;
-    const cls=(key==="番号"?"numCol":key==="コスト"?"costCol":key==="名前"?"nameCol":key.includes("因子")?"factorCol":key==="武器"?"weaponCol":key==="固有技能名"?"skillNameCol":skillCols.includes(key)?"skillCol":c.stat?"statCol":"");
+    const cls=(key==="番号"?"numCol":key==="コスト"?"costCol":key==="名前"?"nameCol":key.includes("因子")?"factorCol":key==="入手"?"obtainCol":key==="武器"?"weaponCol":key==="固有技能名"?"skillNameCol":skillCols.includes(key)?"skillCol":c.stat?"statCol":"");
     html+=`<th class="${cls}" onclick="setEiketsuSearchSort('${key}')">${realKey}${getEiketsuSearchArrow(key)}</th>`;
   });
   html+="</tr>";
@@ -449,6 +469,11 @@ function renderEiketsuSearchRows(list){
     html+="<tr>";
     viewColumns.forEach(c=>{
       const value=cellValue(d,c.key);
+      if(c.key==="入手"){
+        const text=escapeHTML(value);
+        html+=`<td class="obtainCell">${text}</td>`;
+        return;
+      }
       const skillStat=skillCols.includes(c.key)?getSkillTextStat(value):null;
       const colorStat=c.stat||skillStat;
       const style=colorStat?` style="color:${statColors[colorStat]}"`:"";
@@ -482,11 +507,51 @@ function renderEiketsuSearchResults(){
 }
 function render(){renderResult();renderList();renderEiketsuSearchResults();}
 
+const obtainTip=document.getElementById("obtainTip");
+const obtainDate=document.getElementById("obtainDate");
+const obtainDetail=document.getElementById("obtainDetail");
+const obtainNotice=document.getElementById("obtainNotice");
+function hideObtainTip(){obtainTip.hidden=true;}
+function showObtainTip(e){
+  const cell=e.target.closest("td.obtainCell");
+  if(!cell){hideObtainTip();return;}
+  const value=cell.textContent.trim();
+  const match=value.match(/^(\d{4}年\d{1,2}月\d{1,2}日)\s*(.*)$/s);
+  obtainDate.textContent=match?match[1]:"";
+  obtainDetail.textContent=match?match[2]:(value||"入手情報の記載なし");
+  obtainTip.hidden=false;
+  const w=obtainTip.offsetWidth,h=obtainTip.offsetHeight;
+  const x=e.clientX+14+w>window.innerWidth-8?e.clientX-w-14:e.clientX+14;
+  const y=e.clientY+16+h>window.innerHeight-8?e.clientY-h-16:e.clientY+16;
+  obtainTip.style.left=Math.max(8,Math.min(x,window.innerWidth-w-8))+"px";
+  obtainTip.style.top=Math.max(8,Math.min(y,window.innerHeight-h-8))+"px";
+}
+for(const id of ["table","eiketsuSearchResultTable"]){
+  const list=document.getElementById(id);
+  list.addEventListener("mouseover",showObtainTip);
+  list.addEventListener("mouseleave",hideObtainTip);
+}
+window.addEventListener("scroll",hideObtainTip,true);
+window.addEventListener("resize",hideObtainTip);
+window.addEventListener("blur",hideObtainTip);
+function checkObtainData(){
+  const missing=baseData.filter(d=>!cellValue(d,"入手")).length;
+  const dates=baseData.filter(d=>/^\d{4}年\d{1,2}月\d{1,2}日/.test(cellValue(d,"入手"))).length;
+  obtainNotice.textContent=!baseData.length||missing===baseData.length?
+    "英傑一覧.csv に入手情報がありません。日付入りのCSVを確認してください。":
+    !dates?"英傑一覧.csv の入手欄に日付がありません。日付入りのCSVを確認してください。":"";
+  obtainNotice.hidden=!obtainNotice.textContent;
+}
 makeButtons();updateButtons();
 Promise.all([loadCSV(),loadReadings()]).then(()=>{
   const input=document.getElementById("eiketsuNameSearch");
   if(input) input.addEventListener("input",renderEiketsuSearchResults);
+  checkObtainData();
   render();
+}).catch(err=>{
+  obtainNotice.textContent="英傑一覧.csv を読み込めません。HTMLと同じフォルダに置いて、サイトから開いてください。";
+  obtainNotice.hidden=false;
+  console.error(err);
 });
 </script>
 <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
